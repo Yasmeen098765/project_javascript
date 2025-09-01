@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+    Home page
+    </title>
+    <link rel="icon" href="images/logo2.png" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrapltr.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- start header -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-light shadow-lg"
+        style="background-color: #131313"
+      >
+        <div class="container-fluid py-2 pe-4">
+          <div
+            class="d-flex justify-content-between align-items-center w-100 h-100"
+          >
+            <div calss="logo">
+              <a class="navbar-brand" href="#"
+                ><img
+                  src="images/logo2.png"
+                  alt=""
+                  class="mx-2"
+                  style="width: 180px; height: 50px"
+              /></a>
+            </div>
+
+            <div class="links d-flex gap-2 ">
+              <button
+                class="btn btn-outline-warning btn-text-color text-capitalize"
+                type="submit"
+              >
+                <a href="login.html" class="text-decoration-none">login</a>
+              </button>
+              <button
+                class="btn btn-outline-warning btn-text-color text-capitalize"
+                type="submit"
+              >
+                <a href="register.html" class="text-decoration-none">
+                  register</a
+                >
+              </button>
+            </div>
+
+            <ul
+              id="user_info"
+              class=" justify-content-between align-items-center my-2  " 
+            >
+              <li>
+                <a href="#" id="user" class="text-decoration-none"
+                  ></a
+                >
+              </li>
+              <li class="shopping_cart end-0 ms-2">
+                <div class="d-flex align-items-center  shopping_cart1">
+                  <i class="fas fa-shopping-cart icon"></i>
+                  <span class="badge">0</span>
+                </div>
+                
+                <div class="carts_products">
+                  <div class="my-2 carts-products-scroll  ">
+                  </div>
+                  <div
+                    class="viewAllProducts text-center border border-top border-1 border-secondary-subtle border-start-0 border-end-0 border-bottom-0 py-2"
+                  >
+                    <a
+                      class="d-block w-100 text-capitalize text-decoration-none text-dark py-1"
+                      href="cartProducts.html"
+                      >View All Products</a
+                    >
+                  </div>
+                </div>
+              </li>
+              <li>
+                <button
+                  class="btn btn-outline-warning btn-text-color text-capitalize"
+                  type="submit"
+                >
+                  <a href="#" class="text-decoration-none" id="logout">
+                    logout</a
+                  >
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- end header -->
+    <!-- ----------------------------------------------------------------- -->
+    <!-- start section1 -->
+    <section class="w-100 h-100">
+      <div class="container w-100">
+        <div class="m-auto py-4 text-white" style="width: 80%">
+          <!-- start form -->
+          <form class="row g-3">
+            <div class="col-12 col-sm-4">
+              <select
+                id="inputSearchDropdown"
+                class="form-select form-select-color"
+              >
+                <option selected value="Search by Product Name">
+                  Search by Product Name
+                </option>
+                <option value="Search by Category">Search by Category</option>
+              </select>
+            </div>
+            <div class="col-12 col-sm-6">
+              <input
+                type="text"
+                class="form-control form-select-color"
+                id="inputSearch"
+                placeholder="Search..."
+              />
+            </div>
+            <div class="col-12 col-sm-2">
+              <button
+                type="submit"
+                class="btn btn-warning text-capitalize w-100 btn-text-color text-light"
+                id="btn_search"
+              >
+                search
+              </button>
+            </div>
+          </form>
+          <!-- end form -->
+          <!-- ----------------------------------------------------------------- -->
+          <!--products section-->
+          <div class="mt-5 products row">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end section1 -->
+    <!-- ----------------------------------------------------------------- -->
+    <!-- links js -->
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
